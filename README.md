@@ -7,7 +7,7 @@ the largest customer segments.
 
 ## Requirements
 
-Python 3.10 or later.
+Python 3.11 or later.
 
 ```bash
 python -m pip install -r requirements.txt
